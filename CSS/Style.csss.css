@@ -1,0 +1,202 @@
+body{
+    background-color: #282d30;
+
+
+}
+p{
+    margin-top: 1%;
+    font: size 20px;;
+}
+.primerDiv {
+    text-align: center;
+}
+
+.primerDiv span {
+    background-color: rgb(73, 61, 61);
+    display: inline-block;  
+    padding: 1% 3%;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    border-radius: 30px;/
+
+}
+.Prueba{
+margin-bottom: 0;
+padding-bottom: 0;;
+background-color: rgb(110, 68, 40);
+
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul {
+    padding-top: 20px;
+    list-style-type: disc;
+    padding-left: 40px;  
+    background-color: #40484d;
+    margin-top: 0;
+    margin-bottom: -10px;
+    padding-bottom: 20px;
+}
+
+
+ul li {
+  margin-bottom: 10px;     /* aumenta la separación entre cada enlace */
+}
+
+ul li a {
+  color: #ff6600;          /* cambia el color del enlace */
+  text-decoration: none;   /* quita el subrayado */
+  font-weight: bold;       /* lo pone en negrita */
+}
+
+ul li a:hover {
+  color: #282d30;          /* cambia de color al pasar el ratón */
+  text-decoration: underline;
+}
+.brands {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    padding: 40px;
+    background-color: #282d30;
+    margin-top: 0;
+}
+
+.brand-card {
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.brand-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 25px rgba(0, 0, 0, 0.35);
+}
+
+.brand-card img {
+    width: 120px;
+    margin-bottom: 15px;
+    filter: drop-shadow(0px 0px 5px rgba(0,0,0,.4));
+}
+
+/* Colores oficiales */
+.lasportiva {
+    background: linear-gradient(135deg, #ffcc00, #ff9900);
+}
+
+
+.northface {
+    background: linear-gradient(135deg, #e4002b, #8c0018);
+}
+
+.patagonia {
+    background: linear-gradient(135deg, #1f2a44, #4f61af);
+}
+
+.proyectos {
+    padding: 40px 0;
+    background-color: #181c1f;    /* fondo de la sección */
+    color: #ffffff;
+    text-align: center;
+}
+
+.proyectos h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* CONTENEDOR DEL SLIDER */
+.project-slider {
+    max-width: 1100px;
+    margin: 0 auto;
+    overflow: hidden;             /* oculta lo que se sale a los lados */
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* CONTIENE TODAS LAS DIAPOSITIVAS */
+
+
+
+.slide {
+    position: relative;
+    flex: 0 0 100%;
+    height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: inherit;
+    background-size: cover;
+    background-position: center;
+}
+
+.slide:nth-child(1) {
+    background-image: url("img/La\ Sportiva.svg");
+}
+
+.slide:nth-child(2) {
+    background-image: url("CSS/img/proyecto-portfolio.jpg");
+}
+
+.slide:nth-child(3) {
+    background-image: url("CSS/img/proyecto-tienda.jpg");
+}
+
+.slide-overlay {
+    background: rgba(0, 0, 0, 0.55);
+    padding: 20px 40px;
+    border-radius: 18px;
+    text-align: center;
+    max-width: 70%;
+}
+
+.slide-overlay h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.slide-overlay p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+@keyframes slideShow {
+    0%   { transform: translateX(0); }
+    25%  { transform: translateX(0); }
+
+    33%  { transform: translateX(-100%); }
+    58%  { transform: translateX(-100%); }
+
+    66%  { transform: translateX(-200%); }
+    91%  { transform: translateX(-200%); }
+
+    100% { transform: translateX(0); }
+}
+
+@media (max-width: 768px) {
+    .slide {
+        height: 230px;
+    }
+
+    .slide-overlay {
+        max-width: 90%;
+        padding: 15px 20px;
+    }
+
+    .slide-overlay h3 {
+        font-size: 18px;
+    }
+
+    .slide-overlay p {
+        font-size: 13px;
+    }
+}
